@@ -1,0 +1,13 @@
+DFS(Graph, Current, Visited):
+
+    Mark Current as Visited
+    PRINT Current
+
+    FOR each Neighbor of Current:
+
+        IF Neighbor is not Visited:
+
+            DFS(Graph, Neighbor, Visited)
+
+    END FOR
+END DFS

@@ -1,0 +1,22 @@
+BFS(Graph, Start):
+
+    Create an empty Queue
+    Create an empty Visited set
+
+    Mark Start as Visited
+    Enqueue Start into Queue
+
+    WHILE Queue is not empty:
+
+        Current = Dequeue from Queue
+        PRINT Current
+
+        FOR each Neighbor of Current:
+
+            IF Neighbor is not Visited:
+
+                Mark Neighbor as Visited
+                Enqueue Neighbor into Queue
+
+    END WHILE
+END BFS
